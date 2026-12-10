@@ -9,9 +9,12 @@ workflows:
         - 'actions/setup-node@v4.4.0'
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v2.8.0'
-        - 'github/codeql-action@v1'
+        - 'github/codeql-action@v1.1.39'
     '.github/workflows/semantic.yml':
         - 'amannn/action-semantic-pull-request@v1.2.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v4.3.0':
         ref: 'v4.3.0'
@@ -38,8 +41,13 @@ dependencies:
         commit: 'sha1-132e039fa405f9c08a75d867067ef051cef58f6a'
         owner_id: 4038316
         repo_id: 220418983
-    'github/codeql-action@v1':
-        ref: 'v1'
+    'github/codeql-action@v1.1.39':
+        ref: 'v1.1.39'
         commit: 'sha1-231aa2c8a89117b126725a0e11897209b7118144'
         owner_id: 9919
         repo_id: 259445878
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
