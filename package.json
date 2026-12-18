@@ -17,6 +17,7 @@
     "lint:prettier:fix": "prettier --ignore-path .gitignore --write .",
     "test": "npm-run-all --serial lint test:* build",
     "test:unit": "jest",
+    "test:types": "npm run build:types && tsc --project tsconfig.nodenext.json",
     "prepare": "husky"
   },
   "repository": {
