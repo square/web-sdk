@@ -1,3 +1,3 @@
-export * from './payments';
+export * from './payments.js';
 
-export * from './types';
+export * from './types.js';
